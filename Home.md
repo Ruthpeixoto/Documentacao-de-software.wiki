@@ -18,14 +18,23 @@
 
 3. Cite alguns princípios para documentação de software.
 
-Princípios | Documentação
------------|-------------
-*jgbjghl*  | *permissão de leitura*
+     - *ohjhuihuipp;*
+
+     - *huihbuoioli;*
+
+     - *jbjklbbhlbhblkl;*
+
+     - *jbbibibbubobuniu.*
+
+
 
 4. Comente quais são os tipos de documentação que podem ser adotados e cite algum exemplo (modelo, site ou software).
 
 **Tipos de documentação**   |  **Exemplo**  
 ----------------------------|-------------------------
+*blblhbhbhbhbhbhbhbjbbhhbl* | *lblblbhblhblbyhvbuuuvbyhvb*
+*gbhvbhkvgkvfgcrftcjhjbvhhbjblh*| *bvghjvbjkvhgvgkhvghvg*
+
 
 
 5. Como escrever documentação de software?
